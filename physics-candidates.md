@@ -135,6 +135,98 @@ Added 2026-12-11. **This section is from my own background knowledge (to about J
 - **Before.** Particles made only of gluons were predicted in 1972; several candidates since have been ambiguous because glueballs mix with ordinary mesons. X(2370) was first seen in 2011, and its quantum numbers were fixed in 2024.
 - **Watch out.** "Consistent with" is the strongest honest wording.
 
+## Six further areas Algon asked about (11 December)
+
+Web search only, plus the chat log of the final Nanosystems reading-group session in Algon's Drive (I did not read the full transcripts). Background lines are from memory.
+
+### Atomically precise manufacturing: one strong candidate
+- **Carbon mechanosynthesis demonstrated (CBN Nano Technologies).** Three preprints, all already linked in the reading group's chat: inverted-mode STM ([2512.24431](https://arxiv.org/abs/2512.24431)), carbon structures on hydrogenated silicon ([2605.27250](https://arxiv.org/abs/2605.27250), May 2026), and donation and abstraction steps ([2606.13876](https://arxiv.org/abs/2606.13876), June 2026). The May paper reports placing single C2 units at chosen silicon sites, patterning several sites, and building polyyne chains one bond at a time. In "inverted mode" the reactive tool molecules sit on the surface and a flat silicon chip acts as the probe.
+- **Before.** Eigler's xenon atoms (1989); mechanical placement of single silicon atoms (Osaka, 2003–08); hydrogen depassivation lithography (1994 onward); IBM Zurich's tip-made molecules (triangulene 2017, cyclo[18]carbon 2019); Freitas and Merkle's theoretical toolset for carbon dimer placement (2008). Individual steps had been shown; controlled assembly of extended covalent carbon structures had not.
+- **How rare.** The first experimental version of what Drexler-style proposals have assumed since the 1990s.
+- **Watch out.** Company preprints, not peer-reviewed or replicated; flat chains on a surface, not 3D diamondoid; minutes per placement.
+- **Next.** Three-dimensional structures; error rates over long sequences; parallel tips.
+- **Suggested:** Demo, P 0.7, big 5 (higher only if it scales).
+- Also found: an electrically driven, reversible single-molecule motor between gold electrodes (Augsburg, Nature, 22 Oct 2026). Smaller, but a clean result.
+
+### Thermalisation of small systems: a field to watch, no 2026 headline found
+- The work Algon probably has in mind: six atoms in an optical lattice thermalise locally as entanglement grows (Harvard, 2016), and about ten fermions already flow like a fluid (Heidelberg; preprint [2308.09699](https://arxiv.org/pdf/2308.09699)). A June 2026 review, "Few is different", collects this ([arXiv 2509.05049](https://arxiv.org/abs/2509.05049)).
+- 2026 items found: a driven 1D gas that refuses to heat up under repeated kicks (press January 2026; the paper may be from 2025), and the quantum Mpemba effect (a system further from equilibrium relaxing faster) observed and tuned on a superconducting processor (PRL 2026).
+- Nothing experimental here clearly merits its own entry. Spreadsheet row 197 (turbulence) is the nearest existing one.
+- **Theory (second search).** Two proofs stand out, both read from search summaries only:
+  - **A quantum speed limit on thermalisation, proved.** An information-theoretic proof that no system can thermalise faster than half the "Planckian time", ħ/(k_B T) ([Nature Physics, 2026](https://www.nature.com/articles/s41567-026-03397-y); [Phys.org, October](https://phys.org/news/2026-10-physicists-quantum-limit-thermalization.html)). Background from memory: the Planckian time was proposed around 2004 as the fastest possible relaxation, is seen in "strange metals" and matches the black-hole chaos bound of 2015, but had only been conjectured. Suggested: Established fact, P 0.9, big 3–4. The most entry-worthy item in this area.
+  - **Thermalisation must happen.** A proof, without assuming the eigenstate thermalisation hypothesis, that translation-invariant qubit systems with local interactions thermalise ([Nature Communications 17:75, 2026](https://www.nature.com/articles/s41467-025-66777-7.pdf)). I did not see its conditions (from memory it is a high-temperature result; check).
+  - Also: a system-agnostic rigorous route to thermalisation of pure states through out-of-time-order correlators ([arXiv 2604.02417](https://arxiv.org/abs/2604.02417)); a proof of exponentially long "prethermal" plateaus; numerical work on how fast the eigenstate thermalisation hypothesis sets in with size ([arXiv 2602.01809](https://arxiv.org/abs/2602.01809): two kinds of correction, one shrinking polynomially and one exponentially); and "deep thermalisation", where even the ensemble of states left after measuring the rest of the system becomes random, including a phase transition invisible to ordinary observables (PRL, March 2026).
+  - Not found: a theorem giving the number of particles at which thermal behaviour begins. A 2025 preprint on few-body systems obeying the hypothesis ([2506.09011](https://arxiv.org/pdf/2506.09011)) is the nearest.
+
+### High-entropy alloys: nothing beyond what the spreadsheet has
+- Search found only incremental 2026 papers outside Nature and Science. One hit, an oxygen-doped alloy listed with a 2026 date, is from memory a 2018 Nature paper, so treat that listing as wrong. Spreadsheet row 130 (ductile alloys at 2,400 °C) is probably already the year's refractory-alloy entry.
+
+### Amplituhedron programme: mathematics, no headline
+- A proof that the m=2 amplituhedron is a positive geometry, settling a conjecture in a special case (preprint [2610.27903](https://arxiv.org/pdf/2610.27903)); a new "associahedral grid" geometry (PRL, January 2026). No new result from Arkani-Hamed's group turned up. Not an entry on this evidence.
+
+### Foundations of quantum mechanics
+- Spreadsheet row 198 already covers a no-go theorem. The matching 2026 paper I found is a time-ordered version of the "local friendliness" theorem (Physical Review Research, April 2026): quantum theory cannot keep all of locality, free choice and observer-independent measurement outcomes. Its premise, that an observer can be treated as a quantum system, is far from testable.
+- The experimental item is the Vienna interference of 5,000–10,000-atom sodium clusters, already listed under "Delightful". It is the stronger foundations entry.
+
+### Testing quantum gravity
+- **No experiment in 2026.** The proposed test is gravity-induced entanglement: if two masses become entangled through gravity alone, gravity cannot be classical. It needs masses near 10^-14 kg in superpositions about 100 µm wide; experiments are far below that, and electrostatic forces swamp gravity at those distances.
+- **The live 2026 argument is about theory-independence**, which is Algon's interest. A Physical Review D paper (Di Biagio) argues the entanglement test is *not* a theory-independent witness; Marletto's group defends it; others propose single-system and measurement-disturbance tests.
+- Background: gravity has been measured from a 90 mg source mass (Vienna, 2021) and felt by a 0.4 mg levitated particle (2024).
+- Not an entry yet. Worth a line in a "watch next year" list if the post has one.
+
+## Context for the six further areas
+
+From my own background knowledge (to about June 2026), not new searching. "Check" marks details I am unsure of. The mechanosynthesis result already has its context above.
+
+### Planckian bound on thermalisation (proved)
+- **Before.** In the 1990s Sachdev noted that systems near a quantum critical point relax in a time of order ħ/(k_B T), with no other scale. Zaanen (2004) named this "Planckian dissipation" and suggested it was a ceiling. "Strange metals", including cuprates above their transition, show scattering at just this rate (measured across many materials in 2013 and 2019). Separately, Maldacena, Shenker and Stanford (2015) proved a bound of the same form on how fast quantum chaos can grow, saturated by black holes. A bound on thermalisation itself stayed a conjecture.
+- **Why people care.** It would explain why very different materials share one relaxation rate, and it ties laboratory matter to black-hole physics.
+- **Feeds into.** Theories of strange metals and high-temperature superconductors; the near-perfect fluidity of quark–gluon plasma; limits on how fast a quantum computer can prepare thermal states.
+- **How rare.** Proofs of conjectured universal bounds come a few times a decade.
+- **Watch out.** Everything hangs on how "thermalisation time" is defined; read the theorem's statement, including where the factor of one half comes from.
+- **Next.** Whether the bound is tight, which systems saturate it, and whether a matching bound holds for transport (resistivity).
+
+### Proof that thermalisation must occur
+- **Before.** Von Neumann's quantum ergodic theorem (1929); the eigenstate thermalisation hypothesis (Deutsch 1991, Srednicki 1994), confirmed numerically from 2008; "typicality" arguments (2006) that almost every state of a large system looks thermal. Known exceptions: integrable systems, many-body localisation, "scar" states. Rigorous proofs for interacting systems have been almost absent; Shiraishi and Tasaki managed a free-fermion example in 2023.
+- **Why people care.** It is the foundation of statistical mechanics: why the textbook ensembles work for an isolated system.
+- **How rare.** Very; this is a field with far more numerics than theorems.
+- **Watch out.** Such proofs usually hold in a restricted sense (most initial states, or high temperature) and say little about how long it takes.
+- **Next.** Lower temperatures; timescales; connecting to the Planckian bound above.
+
+### Deep thermalisation, and how fast thermal behaviour sets in
+- **Before.** Ordinary thermalisation concerns averages over a subsystem. In 2021–23 groups at Caltech, MIT and Stanford found something stronger: measure the rest of the system, and the states the subsystem is left in are spread uniformly at random. A Rydberg-atom experiment showed it (Nature, 2023), and it is now used to benchmark quantum simulators.
+- **Size dependence.** The standard numerical result (2014) is that deviations from thermal values shrink as one over the square root of the number of quantum states, which grows exponentially with particle number. That is why a handful of particles can already look thermal.
+- **Next.** Experiments on the measurement-invisible transition; using these ensembles as a source of certified randomness.
+
+### Few-atom fluids, the gas that will not heat, and the Mpemba effect
+- **Heidelberg.** Jochim's group builds systems one atom at a time (first shown 2013). Their finding that about ten interacting atoms expand like a fluid echoes a puzzle from particle colliders, where droplets from proton collisions flow collectively although they contain few particles.
+- **The gas that refuses to heat.** A single quantum particle kicked periodically stops absorbing energy ("dynamical localisation", predicted 1979, seen with cold atoms in 1995). Whether interactions destroy this was argued over for decades; the Innsbruck result says a strongly interacting 1D gas keeps it.
+- **Mpemba.** Hot water sometimes freezing faster than cold was reported by a Tanzanian schoolboy in 1963. A general theory came in 2017, a quantum version was predicted in 2023 and seen in trapped ions in 2024.
+
+### Molecular motor in a junction
+- **Before.** Feringa's light-driven rotary motor (1999; Nobel Prize 2016). Electrically driven single-molecule rotors on surfaces under a microscope tip (2011). The step here is a motor wired between two electrodes that reverses with voltage and conducts better while turning.
+- **Why people care.** Electrical drive and read-out is what a device would need.
+
+### Amplituhedron programme
+- **Before.** Arkani-Hamed and Trnka (2013) proposed that particle-collision probabilities in a highly symmetric cousin of the strong force are volumes of a geometric object, with locality and quantum unitarity emerging from the geometry. Extensions followed: "positive geometries" (2017), geometries for simpler theories, "surfaceology" and "hidden zeros" (2023) which reach towards pions and gluons, and cosmological versions.
+- **The 2026 item.** A proof that the m=2 amplituhedron is a positive geometry. The physically relevant case is m=4, so this is a lemma on the way.
+- **Why people care.** It is the most developed attempt to describe physics without assuming spacetime at the start.
+- **Next.** The m=4 case; contact with the real strong force.
+
+### Quantum foundations
+- **Before.** Bell (1964); loophole-free tests (2015); Nobel Prize 2022. The newer line asks about observers: Wigner's friend (1961), Frauchiger and Renner (2018), and the "local friendliness" theorem (Bong and colleagues, 2020), which assumes less than Bell and was violated in a photon experiment where the "observer" was a single photon. A real test needs an observer in superposition; proposals use an AI agent on a quantum computer.
+- **Collapse models.** Theories (GRW 1986 and successors) in which large superpositions fail spontaneously. Interference of ever heavier objects squeezes them; underground X-ray searches ruled out the simplest gravity-linked version in 2020.
+- **How rare.** Theorems arrive yearly; an experiment that shifts the picture is rare, and the 10,000-atom interference is the year's.
+
+### Testing quantum gravity
+- **Before.** Feynman (1957) argued a mass in superposition must put its gravitational field in superposition. In 2017 two groups (Bose and colleagues; Marletto and Vedral) turned this into an experiment: gravity-induced entanglement.
+- **Other routes, less tied to one theory.** Oppenheim's 2023 framework, in which gravity stays classical, predicts a trade-off between random noise in gravity and loss of quantum coherence, so precise weighing experiments can test it without entanglement. Astronomical tests look for energy-dependent photon speed from distant gamma-ray bursts (the bright 2022 burst gave strong limits). Interferometers look for "spacetime noise" (Fermilab's found none; a Caltech successor is being built, check).
+- **How rare.** No direct evidence of quantum gravity exists; any positive result would be the largest entry on the list.
+- **Next.** Entanglement experiments are generally expected in the 2030s. Nearer term: larger superpositions, and shielding electrostatic forces.
+
+### High-entropy alloys
+- **Before.** Introduced in 2004 (Cantor; Yeh): five or more elements in near-equal parts, against the usual one main metal plus additions. Highlights: a chromium–cobalt–nickel alloy with the highest fracture toughness on record at 20 K (Science, 2022), and refractory versions for extreme heat (from 2010). The composition space is vast, which is why it attracts machine-learning searches.
+
 ## Looked for, nothing new this year
 
 - **Fusion:** no new record. NIF's best is still April 2025 (8.6 MJ, gain 4.1); SPARC's first plasma has slipped to 2027; Helion's Polaris reached 150 million °C with deuterium–tritium in February, a private first.
