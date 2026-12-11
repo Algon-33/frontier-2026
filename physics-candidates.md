@@ -289,6 +289,15 @@ Asked by Algon on 11 December. Recent items from search summaries; background fr
 - **Next.** A reversible chip doing useful work at a net saving over a conventional one; Vaire's 2027 part is the test.
 - **For the list.** No 2026 entry. The superconducting sub-Landauer register could be a line under hardware if the preprint has been published.
 
+## Towards a practically useful superconductor
+
+Added 11 December after Algon's note that this is what he cares about. From search summaries.
+
+- **Higher temperature at ambient pressure:** the 151 K pressure-quenched cuprate and the ambient-pressure nickelates (items 3 and 4 above) are the year's results.
+- **Hydrides at lower pressure.** Mg2RhH6 was made and superconducts near 30 K at about 30 GPa, a pressure industrial presses can reach (Chinese Academy of Sciences, JACS 2026, [EurekAlert](https://www.eurekalert.org/news-releases/1150738)). Modest, but it is the experimental end of a programme whose predictions include Mg2IrH6 at up to 160 K at ambient pressure and dozens of other candidates from a screen of 150,000 compounds. None of the high-temperature predictions has been made yet. One quench of a hydride to ambient pressure succeeded structurally but did not superconduct there.
+- **The practical bottleneck is wire.** Today's useful high-temperature superconductor is REBCO tape (1987 material, liquid-nitrogen range). About 15 makers produce over 5,000 km a year; fusion companies are now the main buyers (one reported order of over 10,000 km, unverified), and the cost target is a several-fold drop. China published a national roadmap in January 2026, and Proxima Fusion signed for European production in September. The ETH palm-sized 42 T magnets are made from this tape.
+- **Reading.** No 2026 result brings a room-temperature, ambient-pressure superconductor visibly closer. The nearest things to progress on that goal are the pressure-quench method (if it replicates and transfers to hydrides) and cheaper tape.
+
 ## Looked for, nothing new this year
 
 - **Fusion:** no new record. NIF's best is still April 2025 (8.6 MJ, gain 4.1); SPARC's first plasma has slipped to 2027; Helion's Polaris reached 150 million °C with deuterium–tritium in February, a private first.
