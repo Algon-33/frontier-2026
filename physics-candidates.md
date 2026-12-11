@@ -274,6 +274,21 @@ Asked by Algon on 11 December. The twenty-year picture is from my background kno
 
 **For the list.** Nothing here beyond the two proofs already suggested. The conceptual shift worth a sentence in any entry is the first bullet: statistical mechanics now rests on typicality and entanglement, not ergodicity.
 
+## Reversible computation
+
+Asked by Algon on 11 December. Recent items from search summaries; background from memory.
+
+- **Found for 2025–26.**
+  - Vaire Computing's "Ice River" test chip (22 nm CMOS, 2025): its resonator recovered about half the energy on average, with recovery factors of 1.77 on a capacitor array and 1.41 on an adder ([EE Times](https://www.eetimes.com/vaire-demos-energy-recovery-with-reversible-computing-test-chip/)). No new chip result in 2026; a partially reversible AI chip is reportedly planned for 2027.
+  - Superconducting shift registers dissipating less than Landauer's limit per bit-shift, at delays up to about 0.7 ns (Tolpygo and colleagues, preprint December 2025, [arXiv 2512.22791](https://arxiv.org/abs/2512.22791v1)). No violation: shifting a bit destroys no information.
+  - The irreversible side: ordinary memory erasure measured against the limit and found not to reach it even when done arbitrarily slowly (NTT, PRL, March 2026).
+- **Before.** Landauer (1961): erasing a bit costs at least kT ln 2 of heat. Bennett (1973): computation need not erase, so it has no minimum energy in principle. Fredkin and Toffoli (1982) gave reversible logic gates. "Adiabatic" CMOS, which recovers charge instead of dumping it, was built in the 1990s (MIT's Pendulum processor, 1999), then set aside while ordinary scaling kept delivering. Japanese groups showed superconducting reversible gates below the Landauer energy from 2014. Drexler's rod logic in *Nanosystems* and Merkle and Freitas's later mechanical designs are reversible for the same reason.
+- **Why people care.** Conventional chips dissipate thousands of times the Landauer energy per switching event (check the factor), and that heat now limits data centres. Reversible logic is the only known route far below it.
+- **The catch.** Energy saved scales with how slowly you switch, so there is a trade against speed, and the clocking and energy-recovery circuitry must itself be nearly lossless.
+- **How rare.** A foundry-made reversible test chip was a first, but it belongs to 2025. Nothing from 2026 matches it.
+- **Next.** A reversible chip doing useful work at a net saving over a conventional one; Vaire's 2027 part is the test.
+- **For the list.** No 2026 entry. The superconducting sub-Landauer register could be a line under hardware if the preprint has been published.
+
 ## Looked for, nothing new this year
 
 - **Fusion:** no new record. NIF's best is still April 2025 (8.6 MJ, gain 4.1); SPARC's first plasma has slipped to 2027; Helion's Polaris reached 150 million °C with deuterium–tritium in February, a private first.
