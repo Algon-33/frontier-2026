@@ -1,8 +1,10 @@
-﻿# Frontier of the Year 2026: working notes
+# Frontier of the Year 2026: working notes
 
 Background research for Algon's assigned entries in the 2026 edition of [The Frontier](https://frontier.renaissancephilanthropy.org/), the yearly list of scientific and technological results edited by Gavin Leech and colleagues.
 
 - `context.md`: for each of the 15 assigned rows, what came before, why people work on it, what it feeds into, how rare such an advance is, suggested scores, what the preprints say, and what is likely to come next. Compiled by Claude (Fable 5.2) with Algon, 10 December 2026.
+- `reports/Frontier 2026 prior work review.md`: a deeper review of prior work for the same 15 rows (11 December 2026), with recommended score changes and corrections. **Where it disagrees with `context.md`, trust the report**; its corrections have not yet been applied to `context.md`.
+- `research_notes/Frontier 2026 prior work review/`: the five sets of source notes behind that report, with links and with each claim marked as stated by a source, inferred, or from memory.
 
 How far to trust it is stated at the top of `context.md`: the background is from the model's own knowledge (to about June 2026), the 2026 results are from arXiv preprints and press read through search and fetch summaries, and the Nature and Science papers themselves were not read.
 
