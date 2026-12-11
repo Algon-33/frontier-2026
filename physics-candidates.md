@@ -227,6 +227,53 @@ From my own background knowledge (to about June 2026), not new searching. "Check
 ### High-entropy alloys
 - **Before.** Introduced in 2004 (Cantor; Yeh): five or more elements in near-equal parts, against the usual one main metal plus additions. Highlights: a chromium–cobalt–nickel alloy with the highest fracture toughness on record at 20 K (Science, 2022), and refractory versions for extreme heat (from 2010). The composition space is vast, which is why it attracts machine-learning searches.
 
+## Foundations of thermodynamics and statistical mechanics: where things stand
+
+Asked by Algon on 11 December. The twenty-year picture is from my background knowledge; the 2025–26 items are from search summaries.
+
+**What has changed in two decades**
+- **Ergodicity is no longer the foundation.** The modern justification is *typicality*: for a large system, almost every microstate consistent with the constraints looks like equilibrium, so the dynamics only has to avoid being conspiratorial. The quantum version (2006) is sharper: one pure state of a large system has thermal-looking parts because of entanglement, so no ensemble or ignorance is needed. The eigenstate thermalisation hypothesis says when this holds.
+- **Experiments mapped the exceptions.** The "quantum Newton's cradle" (2006) did not thermalise and was explained by a generalised ensemble with extra conserved quantities, confirmed in 2015. Thermalisation driven by entanglement was seen directly in six atoms (2016). Many-body localisation and "scar" states supplied further exceptions; whether localisation survives in large systems has been in doubt since about 2020.
+- **The second law became exact for small systems.** Fluctuation theorems (1993–99) turn the inequality into an equality about probabilities of entropy-decreasing fluctuations, tested on single molecules from 2002. Maxwell's demon was settled quantitatively: information counts as a thermodynamic resource (theory 2008–10; experiments 2010–12, including Landauer's erasure cost).
+- **Relativity.** The gas distribution is settled (Jüttner's, confirmed by simulation in 2007). On the temperature of a moving body, the growing consensus is that there is no unique answer: the well-defined object is an inverse-temperature four-vector, and "hotter or colder" depends on convention. Real progress came in relativistic fluid dynamics, where a causal and stable first-order theory was found in 2018–22 after decades of trouble.
+- **The low-entropy beginning is still open.** The "Past Hypothesis" (the universe began in a very low-entropy state) remains a postulate. Proposals to avoid it exist (Carroll and Chen 2004; Barbour and colleagues' gravitational "Janus point", 2014) without consensus. What improved is the understanding of gravitational entropy: black-hole evaporation was shown consistent with information conservation (2019), and since 2022 the entropy assigned to horizons has been derived as an ordinary quantum entropy once an observer is included, with empty de Sitter space as the maximum-entropy state.
+
+**2025–26**
+- The two proofs above (the Planckian speed limit; thermalisation in translation-invariant systems) are the clearest advances.
+- Horizon entropy: "Generalized Entropy is von Neumann Entropy II" (Physical Review D, 2026; [arXiv 2601.07910](https://www.arxiv.org/abs/2601.07910)) and an extension to an expanding universe.
+- Relativistic temperature: a 2025 Cambridge University Press paper argues ordinary thermodynamics already covers moving bodies; a 2026 Physics Letters A paper restates the four-vector view ([arXiv 2606.00521](https://arxiv.org/abs/2606.00521)). No experiment.
+- Arrow of time: a survey, "Foundations of Quantum Statistical Mechanics" (arXiv 2612.02098, check the ID), covering quantum versions of the Past Hypothesis; a July 2026 preprint on a gravitational arrow without a special initial condition. No settled result.
+- Experiments: erasing a bit for about 20% less than Landauer's bound by using a bath with a built-in demon (preprint, [arXiv 2602.06560](https://arxiv.org/abs/2602.06560)); a quantum Maxwell's demon verifying the second law under feedback (Tokyo and Harvard, 2025). Confirmations, not surprises.
+
+**Context for the 2025–26 items** (from background knowledge; the two proofs have their own context above)
+
+*Horizon entropy as ordinary quantum entropy*
+- **Before.** Bekenstein and Hawking (1972–75) gave black holes an entropy proportional to horizon area, and Gibbons and Hawking (1977) did the same for the horizon of an expanding universe. What that entropy counts was unclear for fifty years. String theory counted states for special black holes (1996). In 2019 the "island" calculations reproduced the entropy curve expected if evaporation preserves information. In 2022–23 Witten, and then Chandrasekaran, Longo, Penington and Witten, showed that including an observer changes the mathematical type of the algebra of observables so that entropy becomes well defined, and equals area plus the entropy of matter.
+- **Why people care.** It turns a thermodynamic analogy into a derived quantity, and for an expanding universe it says empty space is the state of maximum entropy, which bears on the arrow of time.
+- **How rare.** Part of a steady stream since 2022; the 2026 papers are consolidation.
+- **Watch out.** Entropy is defined only up to a constant, and results hold for small perturbations around fixed backgrounds. No experiment is in sight.
+- **Next.** Realistic cosmologies; what plays the role of the observer; a link to the low-entropy beginning.
+
+*Temperature of a moving body*
+- **Before.** Planck and Einstein (1907–08) said a moving body appears cooler; Ott (1963) said hotter; Landsberg (1966) said unchanged. The dispute ran for decades because each used a different definition of heat. Van Kampen and Israel recast temperature as part of a four-vector in the late 1960s, and simulations in 2007 confirmed the equilibrium velocity distribution.
+- **Why people care.** Practical relativistic thermodynamics (heavy-ion collisions, neutron-star mergers, the early universe) needs a consistent framework; the moving-thermometer puzzle itself is mostly of conceptual interest.
+- **How rare.** These are clarifications, not discoveries.
+- **Next.** Nothing experimental is planned that I know of.
+
+*Arrow of time and the low-entropy beginning*
+- **Before.** Boltzmann saw that the second law needs a special early state. Penrose (1979) estimated how special, and tied it to smooth gravity. Albert (2000) named the "Past Hypothesis". Inflation does not remove the need, since it requires its own special start. Alternatives: Carroll and Chen (2004), where entropy can grow without bound in both time directions; Barbour, Koslowski and Mercati (2014), where gravity alone gives each half of a two-sided universe an arrow.
+- **Why people care.** Every time-asymmetric fact, including memory and causation, is thought to trace to it.
+- **How rare.** Proposals are regular; decisive progress has not happened.
+- **Watch out.** Much of this literature is philosophy of physics, where a "result" is an argument, and P(generalises) does not apply well.
+
+*Demons and Landauer's bound*
+- **Before.** Maxwell (1867) imagined a being sorting molecules to defeat the second law. Szilard (1929) and Landauer (1961) located the cost in handling information; Bennett (1982) put it in erasing memory. Sagawa and Ueda (2008–10) wrote the second law with an information term. Experiments converted information to work (Tokyo, 2010) and measured the erasure cost of one bit (Lyon, 2012).
+- **The 2026 preprint.** Erasing below the bound does not break it. The bound assumes a heat bath in equilibrium; this bath is not, and the "saving" is paid for elsewhere. The interest is in engineering baths as a resource.
+- **Why people care.** Heat from erasure is a floor for computing; present chips sit thousands of times above it (check the factor), so this is about principle for now.
+- **How rare.** Routine for this field: one or two such demonstrations a year.
+
+**For the list.** Nothing here beyond the two proofs already suggested. The conceptual shift worth a sentence in any entry is the first bullet: statistical mechanics now rests on typicality and entanglement, not ergodicity.
+
 ## Looked for, nothing new this year
 
 - **Fusion:** no new record. NIF's best is still April 2025 (8.6 MJ, gain 4.1); SPARC's first plasma has slipped to 2027; Helion's Polaris reached 150 million °C with deuterium–tritium in February, a private first.
