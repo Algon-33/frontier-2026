@@ -2,6 +2,8 @@
 
 From OpenAlex, retrieved 2026-12-13. Removed: junk sources, reviews and compilations, and papers whose arXiv preprint predates 25/07 (year/month). Kept: up to 15 per subfield. "arXiv" is the preprint's year and month where one was found; blank means none was found, not that none exists. Data releases are kept and marked.
 
+**This file is only the raw table.** Context, probability and magnitude guesses for every paper are in `first-pass.md`.
+
 ## Nuclear and high-energy physics
 
 Dropped before reaching 15: 6 junk, 10 review, 24 old preprint.

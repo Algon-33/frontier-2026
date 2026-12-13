@@ -72,7 +72,7 @@ def main():
           f"From OpenAlex, retrieved {today.isoformat()}. Removed: junk sources, reviews and compilations, and papers "
           f"whose arXiv preprint predates {since[:2]}/{since[2:]} (year/month). Kept: up to {keep} per subfield. "
           "\"arXiv\" is the preprint's year and month where one was found; blank means none was found, not that none exists. "
-          "Data releases are kept and marked.", ""]
+          "Data releases are kept and marked.", "", "**This file is only the raw table.** Context, probability and magnitude guesses for every paper are in `first-pass.md`.", ""]
     dump, seen = {}, set()
     for name, sub in SUBFIELDS.items():
         rows, dropped = [], {"junk": 0, "review": 0, "old preprint": 0}
