@@ -37,6 +37,25 @@ Real but modest so far. The heavy AI results of 2026 are in mathematical physics
 - **A glueball, probably.** BESIII's X(2370), a candidate particle made only of gluons, now has several new decay channels at over 9–20 sigma and the right mass and quantum numbers; "consistent with" a glueball is as far as anyone goes. (Physics World Top 10.)
 - **Gears made of liquid** and a **splash-free urinal** shaped like a nautilus shell (Ig Nobel physics prize, 2026). Not verified beyond the lists.
 
+## Co-worker's feedback on the hefty list (13 December) and my response
+
+A colleague of Algon's reviewed items 1–10. Summary of their view, then mine.
+
+| Item | Their view | My response |
+|---|---|---|
+| 1 Yang–Mills | Low importance; not real progress on the problem; belongs under AI doing maths | Agree it belongs under AI/maths, and that my 6–7 was too high as a physics score. I would not go as low as they do: specialists (Bauerschmidt, Hairer) are reported to be studying the proofs, which suggests content worth extracting. Whether a full solution would "start from scratch" cannot be known yet |
+| 2 Navier–Stokes | Maths, no real-world relevance, less significant than the Riemann hypothesis | Agree on all three in substance. (The incompressible equations are a good model of liquids, so "everything is compressible" overstates it, but blow-up has no practical consequence either way) |
+| 3, 4 Superconductors | Materials data; these materials are practically useless; the real problem is manufacturing cost | Agree, and it matches the "bottleneck is wire" section below. Include for reader interest only, at 4 |
+| 7, 9 Antihydrogen, LHCb | Good work, unsurprising; one plain line at most | Agree. Fold into a single line, or into row 115 |
+| 8 Quantinuum | The field is full of PR; needs to be special | Fair. The spreadsheet already has three quantum rows; do not add a fourth |
+| 10 CERN collider | Out of scope | Agree; I had flagged it as a decision, not a result |
+| AI-found superconductors, alloy lab | "AI-washing" of unexceptional results | Largely agree: the materials are low-temperature and the alloy claim is a company's. Drop both |
+| Schrödinger's cat | Fine for "delightful" | Agree |
+
+Not commented on by the colleague: the LZ event (5), the proton radius (6), mechanosynthesis, the palm-sized magnets, static electricity, the Planckian bound.
+
+**Shortlist after feedback:** LZ event (big-if-true); mechanosynthesis; palm-sized 42 T magnets; proton radius folded into the "anomalies retired" row; the Planckian bound proof; superconducting tape as a trend (optional); delightful: the cat, static electricity. The AI mathematics items go to whoever handles AI and maths.
+
 ## Context for each candidate
 
 Added 2026-12-11. **This section is from my own background knowledge (to about June 2026), not from new searching**, so the history is more reliable than anything about the 2026 results themselves. "Check" marks details I am unsure of.
