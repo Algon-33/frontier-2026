@@ -2,6 +2,7 @@
 
 Background research for Algon's assigned entries in the 2026 edition of [The Frontier](https://frontier.renaissancephilanthropy.org/), the yearly list of scientific and technological results edited by Gavin Leech and colleagues.
 
+- **`ITEMS.md`: start here.** All 22 items under consideration (Algon's 15 rows and 7 further candidates) in one file, each with scores, takeaway, what happened, background, reasons to take it seriously, cautions, reaction, next steps and fixes for the entry text. The other files are the working record behind it.
 - `context.md`: for each of the 15 assigned rows, what came before, why people work on it, what it feeds into, how rare such an advance is, suggested scores, what the preprints say, and what is likely to come next. Compiled by Claude (Fable 5.2) with Algon, 10 December 2026.
 - `reports/Frontier 2026 prior work review.md`: a deeper review of prior work for the same 15 rows (11 December 2026), with recommended score changes and corrections. **Where it disagrees with `context.md`, trust the report**; its corrections have not yet been applied to `context.md`.
 - `physics-candidates.md`: further physics results that could go in the 2026 list (hefty, AI-related and delightful), plus six areas Algon asked about (atomically precise manufacturing, thermalisation of small systems, high-entropy alloys, the amplituhedron, quantum foundations, tests of quantum gravity), with background for each. No magnitudes are final: Algon assigns those. Compiled from search summaries and background knowledge; check sources before use.
