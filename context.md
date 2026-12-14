@@ -270,3 +270,155 @@ Your commentary currently mixes the two halves. Suggested fixes:
 
 ### Row 20. The AI containment incident
 This is after my knowledge cutoff and I have not read the sources, so I have no view on the facts or the scores. One editing note: "handles AI training in irresponsible ways" is a judgement, where the rest of the entry reports events; you may want it attributed or cut. "Good?" is blank and presumably should be Bad.
+
+
+---
+
+# Seven further items (added 14 December 2026)
+
+Context in the same form as above for the seven candidates reviewed in `reports/Frontier 2026 candidates review.md`. **That report holds the sourced facts about the 2026 results; this section is the background, and is from my own knowledge (to about June 2026) unless marked.** "Check" marks details I am unsure of.
+
+| Item | Evidence | P | Big | How rare is this kind of advance |
+|---|---|---|---|---|
+| LZ unexplained event | Speculation | 0.03–0.05 | 7–8 | Hints appear every few years; none has survived |
+| Carbon mechanosynthesis | Demo | 0.75 | 5 (6 defensible) | A first, awaited since the 1990s |
+| Proton radius and hydrogen test | RCT etc. | 0.95 | 4 | Closes a 16-year dispute; precision records of this size come about once a decade |
+| LHCb B0 → μμ | RCT etc. | 0.8 | 3 | A milestone expected since 2015 |
+| Palm-sized 42 T magnets | Demo | 0.85 | 4–5 | First stand-alone superconducting magnet above 40 T |
+| Largest matter-wave interference | RCT etc. | 0.95 | 3–4 | A new record roughly every five to seven years |
+| Superconducting tape trend | Real-world | 0.9 | 4–5 | An industrial ramp, not a discovery |
+
+## The LZ event
+
+**What came before.**
+- The evidence for dark matter is astronomical: galaxy clusters (Zwicky, 1933), galaxy rotation (Rubin, 1970s), the microwave background. About 85% of matter is of unknown kind.
+- The leading idea from the 1980s was a "weakly interacting massive particle" (WIMP): a particle with roughly the weak force's strength would be left over from the Big Bang in about the right amount. Goodman and Witten (1985) pointed out that such particles would occasionally bump atomic nuclei in a detector.
+- Detectors grew from grams of germanium to tonnes of liquid xenon: XENON10 (2007), LUX (2013), XENON1T (2018), then LZ in South Dakota, XENONnT in Italy and PandaX-4T in China (all from 2021). Sensitivity improved about a million-fold in thirty years with no confirmed signal.
+- Standard searches look at recoils below about 50 keV, where an ordinary WIMP would deposit most of its energy. "Inelastic" dark matter (2001), which must be kicked into a slightly heavier state to scatter, would instead produce only hard recoils. It was invented to rescue an earlier disputed signal (DAMA's).
+- The "Higgsino", a particle from supersymmetry at about 1.1 TeV, is one of the last simple WIMP candidates not excluded, largely because it is nearly invisible to ordinary searches. It would scatter inelastically, which is why theorists reached for it within days.
+
+**Why people want it.** Identifying dark matter would be the largest discovery in particle physics since the Higgs boson, and the first evidence of a particle outside the Standard Model.
+
+**What it feeds.** Particle theory (supersymmetry would be back); the case for future colliders (a 1 TeV Higgsino is a stated target for the 100 TeV machine); gamma-ray telescopes, which look for the same particles annihilating in the galaxy's centre; cosmology.
+
+**Rarity.** Single-experiment hints at two to three sigma arrive every few years: DAMA (1998 onward), CoGeNT and CDMS-Si (2010–13), XENON1T (2020). All faded or were refuted.
+
+**Caveat.** See the report: one event, soon after a calibration, with blinding that failed.
+
+**What comes next.** LZ's data since April 2024 (it plans to run to 2028); the two rival xenon detectors, which can look in the same energy window within a year or so; and the next generation (a 60–80 tonne xenon detector, XLZD, proposed for the 2030s).
+
+## Carbon mechanosynthesis
+
+**What came before.**
+- Feynman (1959) proposed building with atoms. Drexler (1981; *Nanosystems*, 1992) worked out "mechanosynthesis": chemistry done by holding reactive fragments in position and pressing them together.
+- Scanning probes made atoms movable: Eigler's 35 xenon atoms spelling "IBM" (1989, at 4 K); bonds made one at a time (Cornell, 1999); single silicon atoms pushed in and pulled out mechanically (Osaka, 2003), then swapped at room temperature (2008).
+- Hydrogen depassivation lithography (Illinois, 1994) removes single hydrogen atoms from silicon with the tip. It became a working technology: single-atom transistors (Sydney, 2012) and Zyvex's commercial tools.
+- IBM Zurich used tips to do chemistry on single molecules, making species that cannot be made in a flask (triangulene, 2017; a ring of 18 carbon atoms, 2019).
+- The theory side: Smalley's objection (2001–03) that "fingers" would be too fat and too sticky; Merkle and Freitas's answer in the form of specific designs, including a germanium-tipped tool for placing two carbon atoms (2003) and a "minimal toolset" of nine tools (2008). The CBN tool is recognisably of that family.
+- CBN Nano Technologies is the research arm of a Canadian security-printing company, with Freitas and Merkle on staff, and has worked on this largely out of public view for about a decade (check).
+
+**Why people want it.** The long-range aim is general-purpose manufacturing with every atom specified. Nearer uses are atomically exact electronic and quantum devices, where the position of single atoms already matters.
+
+**What it feeds.** Surface chemistry (new bonded structures, such as the four-carbon unit reported); silicon quantum devices; the debate over whether Drexler-style nanotechnology is feasible, which bears on forecasts of what advanced AI could build.
+
+**Rarity.** Individual steps had been shown for twenty years. A repeatable, counted, iterated placement of carbon by mechanical positioning is a first.
+
+**Caveat.** Four atoms, at 4 K, one probe, unreviewed.
+
+**What comes next.** Three-dimensional structures, starting with diamond-like cages; recharging and reusing tools; automation of long sequences with error detection; many probes in parallel; warmer operation. The Freitas–Merkle roadmap needs all of these.
+
+## The proton radius and the hydrogen test
+
+**What came before.**
+- Hofstadter measured the proton's size by electron scattering in the 1950s. By 2010 scattering and hydrogen spectroscopy agreed on about 0.877 fm.
+- 2010: the CREMA collaboration at the Paul Scherrer Institute replaced the electron with a muon, which orbits 200 times closer and so feels the proton's size far more strongly, and found 0.8418 fm: 4% smaller and seven standard deviations away. A 2013 update gave 0.84087(39) fm.
+- The exciting explanation was a new force that treats muons and electrons differently. It was taken seriously because the muon's magnetism (see row 115) seemed anomalous too.
+- New ordinary-hydrogen measurements then disagreed with each other: Garching 2017 small; Paris 2018 large; York 2019 small; Garching 2020 in between; Colorado State 2021 large. A new scattering experiment (PRad, 2019) came out small.
+- The official recommended value was lowered to 0.8414 fm in 2018 on the weight of the muonic result, with the older measurements unexplained.
+
+**Why people want it.** Hydrogen is the one atom simple enough to calculate almost exactly, so it is the sharpest test of quantum electrodynamics. The proton's size and the Rydberg constant are the two inputs that limit that test, and they are extracted together.
+
+**What it feeds.** The Rydberg constant, which enters all of atomic physics; searches for new light particles, which would shift hydrogen's lines; checks of lattice calculations of the proton's structure; the same measurements in deuterium and helium.
+
+**Rarity.** A 2.5-fold gain in a quantity measured for decades, and the end of a well-known puzzle. The outcome is the dull one: some older experiments were off.
+
+**Caveat.** Why the earlier measurements were high has not been explained. Scattering results from 2026 are pending.
+
+**What comes next.** PRad-II (Jefferson Lab) and AMBER (CERN, with muons) results; deuterium; the hydrogen-like helium ion; and theory, since calculation is becoming the limit.
+
+## LHCb's B0 → μμ
+
+**What came before.**
+- In the Standard Model a B meson cannot decay to two muons directly; it happens only through rare quantum loops, at a few parts per billion for the Bs and a few parts in ten billion for the B0.
+- Because the predicted rate is so small and so well calculated, new heavy particles could change it greatly. In the 2000s this decay was the most sensitive indirect test of supersymmetry, which could have raised the rate a hundredfold.
+- Searches ran from 1984 through the Tevatron. LHCb saw the first evidence for the Bs decay in 2012, and with CMS observed it in 2014–15, at the predicted rate. That result removed large parts of supersymmetry's parameter space.
+- The same 2015 analysis showed three-sigma "evidence" for the B0 decay at several times the predicted rate. More data did not support it.
+- 2014–21: a set of "flavour anomalies" in related decays suggested muons and electrons behaved differently; they disappeared in a 2022 reanalysis.
+- LHCb was rebuilt for 2022 with five times the collision rate and a trigger done entirely in software.
+
+**Why people want it.** The ratio of the two decay rates tests whether any new physics distinguishes quark generations in the same way the Standard Model does.
+
+**What it feeds.** Limits on supersymmetry, leptoquarks and new force carriers at masses above what the LHC can produce directly.
+
+**Rarity.** A long-awaited milestone, with no surprise in it.
+
+**Caveat.** Three sigma, in a channel where three sigma has been wrong before.
+
+**What comes next.** A five-sigma observation with the rest of this run and the next; a CMS result of similar reach; a second LHCb upgrade in the 2030s.
+
+## Palm-sized 42 T magnets
+
+**What came before.**
+- Steady magnetic fields above about 23 T were for decades the preserve of resistive (copper) magnets drawing 20–30 megawatts, at a handful of national laboratories. The record for those is about 42 T (Hefei, 2024, check).
+- "Hybrid" magnets add a superconducting outer coil: 45 T at Tallahassee since 1999, 45.2 T at Hefei (2022).
+- Conventional superconducting wire gives out near 23 T. High-temperature superconductors (1986–87) can carry current in much higher fields, and became usable as tape in the 2000s.
+- "No-insulation" winding (MIT, 2011) lets current bypass a failing spot, which solved the problem of such coils destroying themselves.
+- Milestones with the tape: a 32 T all-superconducting user magnet (Tallahassee, 2017); a tiny insert reaching 45.5 T inside a 31 T resistive magnet (2019); 1.2 GHz NMR magnets at 28 T (commercial, 2020); a 20 T large fusion coil (MIT and Commonwealth Fusion, 2021); China's 35.6 T user magnet (2026).
+
+**Why people want it.** NMR resolution and sensitivity rise steeply with field. Many quantum states of matter appear only at high field. Access today means competing for time at a national facility.
+
+**What it feeds.** NMR and its sensitivity-boosted variant (which needs compact high-field microwave sources, the "gyrotrons" the ETH group is building); condensed-matter physics; possibly teaching and small-laboratory research.
+
+**Rarity.** The first stand-alone superconducting magnet above 40 T that I can find, and by far the smallest above 30 T.
+
+**Caveat.** A 3 mm bore; field uniformity and stability not shown.
+
+**What comes next.** A larger bore; shimming the field to NMR quality; holding the field without a power supply; a commercial benchtop version.
+
+## The largest matter-wave interference
+
+**What came before.**
+- De Broglie (1924) proposed that matter has a wavelength; electrons showed it in 1927, neutrons and atoms later.
+- Vienna made it a programme: C60 molecules (1999); a tailored molecule of 810 atoms (2013); molecules of about 2,000 atoms and 25,000 mass units (2019); a natural peptide (2020).
+- A numerical "macroscopicity" scale (Nimmrichter and Hornberger, 2013) ranks such experiments by how much of the space of possible modifications to quantum mechanics they exclude.
+- Other kinds of large quantum state: currents flowing both ways at once in superconducting loops (2000); a 16-microgram crystal vibrating in a superposition (ETH Zurich, 2023). These are heavier but the superposed states differ by far smaller distances.
+- Glass nanoparticles a thousand times heavier than the sodium clusters have been cooled to their quantum ground state (Vienna, 2020), but nobody has yet made one interfere.
+
+**Why people want it.** Nobody knows whether quantum mechanics holds without limit as objects get larger. "Collapse" theories (1986 onward) say it fails, at a rate that grows with mass; some link the failure to gravity.
+
+**What it feeds.** Foundations; force sensing with matter waves; the long road to the gravity experiments in the candidates file, which need superpositions of much heavier objects.
+
+**Rarity.** A new mass record about every five to seven years.
+
+**Caveat.** The strongest limits on collapse theories now come from other experiments (searching for the faint radiation or heating collapse would cause). Interference is the direct test, but not the tightest one.
+
+**What comes next.** Clusters of a million mass units in the same apparatus (check); interference of levitated nanoparticles; a proposed space mission.
+
+## Superconducting tape as a trend
+
+**What came before.**
+- The material (rare-earth barium copper oxide) dates from 1987 and superconducts in liquid nitrogen. It is a brittle ceramic, and making kilometres of flexible conductor from it took twenty years: a metal ribbon, buffer layers to align the crystals, a micron of superconductor, and a silver and copper coat.
+- An earlier generation of wire (bismuth-based, 1990s) worked but used much silver and did poorly in high fields.
+- Early uses were demonstration power cables: Long Island (2008); a 1 km cable in Essen, Germany (2014); Chicago (2021).
+- Fusion changed the scale. Fusion power in a magnetic bottle rises with the fourth power of field strength, so stronger magnets allow much smaller reactors. MIT and Commonwealth Fusion's 20 T coil (2021) used about 270 km of tape and persuaded investors. World output rose roughly tenfold between 2018 and 2023 (check).
+- Makers are few: Fujikura and Faraday Factory (Japan), Shanghai Superconductor (China), SuperPower (US, Japanese-owned), SuNAM (Korea), and others.
+
+**Why people want it.** Lossless current at practical temperatures, and magnets stronger than any older superconductor allows.
+
+**What it feeds.** Fusion; accelerator magnets for future colliders; NMR and MRI; city power cables where there is no room for more copper; data-centre power; motors and generators for ships, wind turbines and aircraft.
+
+**Rarity.** This is an industry scaling up, and belongs with entries like "solar and battery production continues".
+
+**Caveat.** Price. Fusion is nearly the only large buyer.
+
+**What comes next.** SPARC's first plasma and energy-gain attempt (2027); the ARC plant the Fujikura order is for; whether cost per unit falls with volume; cheaper rival conductors (iron-based wires).
