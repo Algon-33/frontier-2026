@@ -29,7 +29,7 @@ All 75 papers in `top-cited-2026.md` are covered below, singly or in groups. P a
 | Paper | What it is and why it matters | How new | P | Big | Verdict |
 |---|---|---|---|---|---|
 | JUNO, first reactor-neutrino data (Nature) | New giant detector's first measurement of how neutrinos change type | First result from a flagship | 0.97 | 4–5 | *Have* (row 116) |
-| LZ, extended energy window (PRL, 1 Dec) | The single unexplained 248 keV event. 141 citations in under two weeks | Rare kind of hint; all earlier ones faded | 0.05–0.1 | 7–8 | *Have* (candidate 5) |
+| LZ, extended energy window (PRL, 1 Dec) | The single unexplained 248 keV event. 141 citations by mid-December, about three and a half months after the preprint | Rare kind of hint; all earlier ones faded | 0.05–0.1 | 7–8 | *Have* (candidate 5) |
 | Higgsino interpretation of the LZ event (PRL) | A heavy supersymmetric particle that scatters "inelastically" would give such a high-energy recoil | Fast theory response | 0.03 | 7–8 | Fold into LZ |
 | Strong constraints on Higgsino dark matter from solar capture (PRL) | The Sun would capture such particles; existing data already squeeze the idea above | Counter-argument | 0.7 | 3 | Fold into LZ |
 | Inelastic signatures of electroweak dark matter (PRL) | A wider family of models giving the same signature | Theory | 0.03 | 7 | Fold into LZ |
